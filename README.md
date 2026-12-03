@@ -6,6 +6,10 @@ This project focuses on analyzing Blinkit's grocery sales data using Microsoft P
 
 The main objective was to practice data analysis, build an interactive dashboard, and identify useful business insights from the dataset.
 
+## Dashboard Preview
+
+![Blinkit Power BI Dashboard](Dashboard.png)
+
 ## Tools Used
 
 - Microsoft Power BI
